@@ -113,16 +113,26 @@ public class Canvas
     // purposes.
     public void draw(Object referenceObject, String color, Shape shape)
     {
-        objects.remove(referenceObect);     // just-in-case it was already there.
+        objects.remove(referenceObect);     // just in case it was already there.
         objects.add(referenceObject);       // add at the end.
         shapes.put(referenceObject, new ShapeDescription(shape, color));
         redraw();
     }
     
     /**
-     *  Erase a given
-     */
+     *  Erase a given shape's from the screen.
+     *  
+     *  @param referenceObject      the shape-object to be erased.
+    */
+    public void erase(Object referenceObject)
+    {
+        objects.remove(referenceObject);    // just in case it was already there.
+        shapes.remove(referenceObject);
+        redraw();
+    }
     
-        }
+    
+    
+    
     }
 }
