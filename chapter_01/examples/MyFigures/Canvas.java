@@ -100,6 +100,28 @@ public class Canvas
         frame.setVisible(visible);
     }
     
+    /**
+     * Draw a given shape onto the canvas.
+     * 
+     * @param referenceObject   an object to define identity for this shape.
+     * @param color             the color of the shape.
+     * @param shape             the shape-object to be drawn on the canvas.
+    */
+    // Note: this is slightly backwards way of maintaining the 
+    // shape-objects. It is carefully designed to keep the visible-shape-
+    // interfaces in this project clean and simple for educational 
+    // purposes.
+    public void draw(Object referenceObject, String color, Shape shape)
+    {
+        objects.remove(referenceObect);     // just-in-case it was already there.
+        objects.add(referenceObject);       // add at the end.
+        shapes.put(referenceObject, new ShapeDescription(shape, color));
+        redraw();
+    }
+    
+    /**
+     *  Erase a given
+     */
     
         }
     }
