@@ -227,6 +227,29 @@ public class Canvas
         g.drawImage(canvasImage, 0, 0, null);
     }
     
-
+    /** *********************************************************************
+     * Inner-class ShapeDescription
+     * 
+     */
+    private class ShapeDescription
+    {
+        private Shape shape;
+        private String colorString;
+        
+        /**
+         * class constructor-method
+         */
+        public ShapeDescription(Shape shape, String color)
+        {
+           this.shape = shape;
+           colorString = color;
+        }
+        
+        public void draw(Graphics2D graphic)
+        {
+            setForegroundColor(colorString);
+            graphic.fill(shape);
+        }
     }
+    
 }
