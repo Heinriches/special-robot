@@ -1,7 +1,7 @@
 import javax.swing.*;
 import java.awt.*;
-import java.util.Lists;
-import java.uil.*;
+import java.util.List;
+import java.util.*;
 
 /**
  * Canvas is a class to allow for simple graphical drawing on a canvas.
@@ -46,7 +46,7 @@ public class Canvas
     private Color backgroundColor;
     private Image canvasImage;
     private List<Object> objects;
-    private HashMap<Object, ShapeDesciption> shapes;
+    private HashMap<Object, ShapeDescription> shapes;
     
     /**
      * Create a Canvas.
@@ -58,7 +58,7 @@ public class Canvas
    
     private Canvas(String title, int width, int height, Color bgColor)
     {
-        frame = new JFframe();
+        frame = new JFrame();
         canvas = new CanvasPane();
         
         frame.setContentPane(canvas);
@@ -70,7 +70,7 @@ public class Canvas
         backgroundColor = bgColor;
         frame.pack();
         
-        objects = new ArrayList<Objets>();
+        objects = new ArrayList<Object>();
         
         shapes = new HashMap<Object, ShapeDescription>();
     }
@@ -113,7 +113,7 @@ public class Canvas
     // purposes.
     public void draw(Object referenceObject, String color, Shape shape)
     {
-        objects.remove(referenceObect);     // just in case it was already there.
+        objects.remove(referenceObject);     // just in case it was already there.
         objects.add(referenceObject);       // add at the end.
         shapes.put(referenceObject, new ShapeDescription(shape, color));
         redraw();
@@ -228,6 +228,7 @@ public class Canvas
         {
             g.drawImage(canvasImage, 0, 0, null);
         }
+    }
     
     /** *********************************************************************
      * Inner-class ShapeDescription
