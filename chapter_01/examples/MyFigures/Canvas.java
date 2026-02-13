@@ -191,5 +191,19 @@ public class Canvas
         }
     }
     
+    /**
+     * Redraw all the shapes on the Canvas.
+     * 
+     */
+    public void redraw()
+    {
+        erase();
+        for(Object shape: objects)
+        {
+            shapes.get(shape).draw(graphic);
+        }
+        canvas.repaint();
+    }
+    
     }
 }
