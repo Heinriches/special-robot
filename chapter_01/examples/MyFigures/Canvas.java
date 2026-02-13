@@ -224,8 +224,10 @@ public class Canvas
      */
     private class CanvasPane extends JPanel
     {
-        g.drawImage(canvasImage, 0, 0, null);
-    }
+        public void paint(Graphics g)
+        {
+            g.drawImage(canvasImage, 0, 0, null);
+        }
     
     /** *********************************************************************
      * Inner-class ShapeDescription
