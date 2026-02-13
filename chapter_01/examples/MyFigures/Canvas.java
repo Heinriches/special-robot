@@ -142,9 +142,9 @@ public class Canvas
         {
             graphic.setColor(new Color(235, 25, 25));
         }
-        else if(colorString.equals("black")
+        else if(colorString.equals("black"))
         {
-            graphic.setColor(Color.black));
+            graphic.setColor(Color.black);
         }
         else if(colorString.equals("blue"))
         {
