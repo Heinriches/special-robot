@@ -212,12 +212,21 @@ public class Canvas
     {
         Color original = graphic.getColor();
         graphic.setColor(backgroundColor);
-        
         Dimension size = canvas.getSize();
         graphic.fill(new Rectangle(0, 0, size.width, size.height));
-        
         graphic.setColor(original);
     }
     
+    /** *********************************************************************
+     * Inner-class CanvasPane - the actual canvas-component contained in the
+     * Canvas-frame. this is -- essentially -- a JPanel with added-capability
+     * to refresh the image drawn on it.
+     */
+    private class CanvasPane extends JPanel
+    {
+        g.drawImage(canvasImage, 0, 0, null);
+    }
+    
+
     }
 }
