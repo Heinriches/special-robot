@@ -172,6 +172,24 @@ public class Canvas
         }
     }
     
+    /**
+     * Wait for a specific number of miliseconds before finishing.
+     * This provides an easy way to specify a small delay, which can
+     * be used when producing animations.
+     * 
+     * @param miliseconds       the amount of time representing the delay.
+     */
+    public void wait(int miliseconds)
+    {
+        try
+        {
+            Thread.sleep(miliseconds);
+        }
+        catch(Exception e)
+        {
+            // Ignoring exception at the moment
+        }
+    }
     
     }
 }
