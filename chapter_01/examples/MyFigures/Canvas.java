@@ -205,5 +205,19 @@ public class Canvas
         canvas.repaint();
     }
     
+    /**
+     * Erase the whole Canvas (does NOT repaint it).
+     */
+    public void erase()
+    {
+        Color original = graphic.getColor();
+        graphic.setColor(backgroundColor);
+        
+        Dimension size = canvas.getSize();
+        graphic.fill(new Rectangle(0, 0, size.width, size.height));
+        
+        graphic.setColor(original);
+    }
+    
     }
 }
