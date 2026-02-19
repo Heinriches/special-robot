@@ -146,4 +146,14 @@ public class Circle
             draw();
         }
     }
+    
+    /**
+     * A method for changing the size of the circle to a new user-given 'diameter", in pixels.
+     */
+    public void changeSize(int newDiameter)
+    {
+        erase();
+        diameter = newdiameter;
+        draw();
+    }
 }
