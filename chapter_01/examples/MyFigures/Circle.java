@@ -180,4 +180,16 @@ public class Circle
             canvas.wait(10);
         }
     }
+    
+    /**
+     * A method for erasing the circle on the screen.
+     */
+    public void erase()
+    {
+        if(isVisible)
+        {
+            Canvas canvas = Canvas.getCanvas();
+            canvas.erase(this);
+        }
+    }
 }
