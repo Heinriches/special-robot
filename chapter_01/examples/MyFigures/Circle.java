@@ -130,7 +130,7 @@ public class Circle
     {
         int delta;
         
-        if(delta < 0)
+        if(distance < 0)
         {
             delta = -1;
             distance = -distance;
