@@ -148,12 +148,36 @@ public class Circle
     }
     
     /**
-     * A method for changing the size of the circle to a new user-given 'diameter", in pixels.
+     * A method for changing the size of the circle to a new user-given 'newDiameter", in pixels.
      */
     public void changeSize(int newDiameter)
     {
         erase();
         diameter = newdiameter;
         draw();
+    }
+    
+    /**
+     * A method for changing the color of the circle to a new user-given "newColor".
+     * (valid colors are: "red", "yellow", "blue", "green", "magenta", and "black")
+     */
+    public void changeColor(String newColor)
+    {
+        color = newColor;
+        draw();
+    }
+    
+    /**
+     * A method for drawing the circle with the current specifications on the screen. 
+     */
+    public void draw()
+    {
+        if(isVisible)
+        {
+            Canvas canvas = Canvas.getCanvas();
+            canvas.draw(this, color, newEllipse2D.Double(xPosition, yPosition,
+                                                        diameter, diameter));
+            canvas.wait(10);
+        }
     }
 }
