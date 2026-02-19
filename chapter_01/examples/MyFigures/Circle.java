@@ -153,7 +153,7 @@ public class Circle
     public void changeSize(int newDiameter)
     {
         erase();
-        diameter = newdiameter;
+        diameter = newDiameter;
         draw();
     }
     
