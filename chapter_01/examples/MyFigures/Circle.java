@@ -1,33 +1,149 @@
+import java.awt.*;
+import java.awt.geom.*;
 
 /**
- * Write a description of class Circle here.
+ * A circle that can be manipulated and that draws itself on a canvas.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Michael Kolling and David J. Barnes
+ * @version 7.0
  */
+
 public class Circle
 {
-    // instance variables - replace the example below with your own
-    private int x;
+    // initialise class-instance attributes
+    private int diameter;
+    private int xPosition;
+    private int yPosition;
+    private String color;
+    private boolean isVisible;
 
     /**
-     * Constructor for objects of class Circle
+     * The constructor-method, used to create a new circle at a default-position with a default-color.
      */
     public Circle()
     {
         // initialise instance variables
-        x = 0;
+        diameter = 68;
+        xPosition = 230;
+        yPosition = 90;
+        color = "blue";
     }
 
     /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
+     * A method to make the circle visible. If it was already visible, do nothing.
      */
-    public int sampleMethod(int y)
+    public void makeVisible()
     {
-        // put your code here
-        return x + y;
+        isVisible = true;
+        draw();
+    }
+    
+    /**
+     * A method to make the circle invisible. If it was already invisible, do nothing.
+     */
+    public void makeInvisible()
+    {
+        erase();
+        isVisible();
+    }
+    
+    /**
+     * A method to move the circle a few pixels to the right.
+     */
+    public void moveRight()
+    {
+        moveHorizontal(20);
+    }
+    
+    /**
+     * A method to move the circle a few pixels to the left.
+     */
+    public void moveLeft()
+    {
+        moveHorizontal(-20);
+    }
+    
+    /**
+     * A method to move the circle a few pixels up.
+     */
+    public void moveUp()
+    {
+        moveVerticlal(-20);
+    }
+    
+    /**
+     * A method to move the circle a few pixels down.
+     */
+    public void moveDown()
+    {
+        moveVertical(20);
+    }
+    
+    /**
+     * A method for moving the circle horizontally a number of pixels, by a user-given "distance".
+     */
+    public void moveHorizontal(int distance)
+    {
+        erase();
+        xPosition += distance;
+        draw();
+    }
+    
+    /**
+     * A method for moving the circle vertically a number of pixels, by a user-given "distance".
+     */
+    public void moveVertical(int distance)
+    {
+        erase();
+        yPosition += distance;
+        draw();
+    }
+    
+    /**
+     * A method for slowly moving the circle horizontally a number of pixels, by a user-given "distance".
+     */
+    public void slowMoveHorizontal(int distance)
+    {
+        int delta;
+        
+        if distance < 0)
+        {
+            delta = -1;
+            distance = -distance;
+        }
+        else
+        {
+            delta = 1;
+        }
+        
+        for(int i = 0; i < distance; i++)
+        {
+            xPosition += delta;
+            draw();
+        }
+    }
+    
+    /**
+     * A method for moving the circle vertically a number of pixels, by a user-given "distance".
+     */ 
+    public void slowMoveVertical(int distance)
+    {
+        int delta;
+        
+        if(delta < 0)
+        {
+            delta = -1;
+            distance = -distance;
+        }
+        else
+        {
+            delta = 1;
+        }
+        
+        for(int i= 0; i< distance; i++)
+        {
+            yPosition += delta;
+            draw();
+        }
     }
 }
