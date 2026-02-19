@@ -68,7 +68,7 @@ public class Circle
      */
     public void moveUp()
     {
-        moveVerticlal(-20);
+        moveVertical(-20);
     }
     
     /**
@@ -106,7 +106,7 @@ public class Circle
     {
         int delta;
         
-        if distance < 0)
+        if(distance < 0)
         {
             delta = -1;
             distance = -distance;
