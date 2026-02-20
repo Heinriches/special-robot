@@ -38,4 +38,13 @@ public class Square
         isVisible = true;
         draw();
     }
+    
+    /**
+     * Makes this Square invisible. If it was already invisible, do nothing.
+     */
+    public void makeInvisible()
+    {
+        erase();
+        isVisible = false;
+    }
 }
