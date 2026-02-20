@@ -164,4 +164,15 @@ public class Square
         size = newSize;
         draw();
     }
+    
+    /**
+     * Changes the color of the square.
+     * 
+     * @param newColor  The new color for the square ("red", "yellow", "blue", "green", "magenta", or "black"). 
+     */
+    public void changeColor(String newColor)
+    {
+        color = newColor;
+        draw();
+    }
 }
