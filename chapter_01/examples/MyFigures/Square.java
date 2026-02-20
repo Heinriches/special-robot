@@ -9,7 +9,6 @@ import java.awt.*;
 
 public class Square
 {
-    // instance variables
     private int size;
     private int xPosition;
     private int yPosition;
@@ -17,12 +16,11 @@ public class Square
     private boolean isVisible;
 
     /**
-     * Constructor for objects of class Square.
-     * (Creates a new square object at a default position, with a default color)
+     * Constructor:
+     * Creates a new square object at a default position, with a default color.
      */
     public Square()
     {
-        // initialise instance variables
         size = 60;
         xPosition = 310;
         yPosition = 120;
@@ -31,7 +29,7 @@ public class Square
     }
 
     /**
-     * Makes this Square visible. If it was already visible, do nothing.
+     * Makes this square visible. If it was already visible, do nothing.
      */
     public void makeVisible()
     {
@@ -40,7 +38,7 @@ public class Square
     }
     
     /**
-     * Makes this Square invisible. If it was already invisible, do nothing.
+     * Makes this square invisible. If it was already invisible, do nothing.
      */
     public void makeInvisible()
     {
@@ -49,7 +47,7 @@ public class Square
     }
     
     /**
-     * Moves the Square a few pixels to the right.
+     * Moves the square a few pixels to the right.
      */
     public void moveRight()
     {
@@ -57,7 +55,7 @@ public class Square
     }
     
     /**
-     * Moves the Square a few pixels to the left.
+     * Moves the square a few pixels to the left.
      */
     public void moveLeft()
     {
@@ -65,7 +63,7 @@ public class Square
     }
     
     /**
-     * Moves the Square a few pixels up.
+     * Moves the square a few pixels up.
      */
     public void moveUp()
     {
@@ -73,10 +71,22 @@ public class Square
     }
     
     /**
-     * Moves the Square a few pixels down.
+     * Moves the square a few pixels down.
      */
     public void moveDown()
     {
         moveVertical(20);
+    }
+    
+    /**
+     * Moves the square horizontally.
+     * 
+     * @param distance  The number of pixels to move (positive moves to the right, negative to the left).
+     */
+    public void moveHorizontal(int distance)
+    {
+        erase();
+        xPosition += distance;
+        draw();
     }
 }
