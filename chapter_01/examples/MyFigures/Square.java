@@ -31,14 +31,11 @@ public class Square
     }
 
     /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
+     * Makes this Square visible. If it was already visible, do nothing.
      */
-    public int sampleMethod(int y)
+    public void makeVisible()
     {
-        // put your code here
-        return x + y;
+        isVisible = true;
+        draw();
     }
 }
