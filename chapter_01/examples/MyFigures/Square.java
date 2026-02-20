@@ -64,4 +64,15 @@ public class Square
         moveHorizontal(-20);
     }
     
+    /**
+     * Moves the Square a few pixels up.
+     */
+    public void moveUp()
+    {
+        moveVertical(-20);
+    }
+    
+    /**
+     * 
+     */
 }
