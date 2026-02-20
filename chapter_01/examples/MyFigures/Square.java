@@ -127,4 +127,30 @@ public class Square
         }
     }
     
+    /**
+     * Slowly moves the square vertically.
+     * 
+     * @param distance  The number os pixels to move (positive moves down, negative moves up).
+     */
+    public void slowMoveVertical(int distance)
+    {
+        int delta;
+        
+        if(distance < 0)
+        {
+            delta = -1;
+            distance = -distance;
+        }
+        else
+        {
+            delta = 1;
+        }
+        
+        for(int i = 0; i < distance; i++)
+        {
+            yPosition += delta;
+            draw();
+        }
+    }
+    
 }
