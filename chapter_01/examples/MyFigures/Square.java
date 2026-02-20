@@ -95,7 +95,7 @@ public class Square
      * 
      * @param distance  The number of pixels to move (positive moves down, negative up).
      */
-    public void moveVertival(int distance)
+    public void moveVertical(int distance)
     {
         erase();
         yPosition += distance;
