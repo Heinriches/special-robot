@@ -1,17 +1,24 @@
+import java.awt.*;
 
 /**
- * Write a description of class Square here.
+ * A square that can be manipulated, and that draws itself on a canvas.
  *
- * @author (your name)
- * @version (a version number or a date)
+ * @author Michael Kolling and David J. Barnes
+ * @version 7.0
  */
+
 public class Square
 {
-    // instance variables - replace the example below with your own
-    private int x;
+    // instance variables
+    private int size;
+    private int xPosition;
+    private int yPosition;
+    private String color;
+    private boolean isVisible;
 
     /**
-     * Constructor for objects of class Square
+     * Constructor for objects of class Square.
+     * (Create a new square object at a default position, with a default color)
      */
     public Square()
     {
