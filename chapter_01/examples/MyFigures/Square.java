@@ -18,12 +18,16 @@ public class Square
 
     /**
      * Constructor for objects of class Square.
-     * (Create a new square object at a default position, with a default color)
+     * (Creates a new square object at a default position, with a default color)
      */
     public Square()
     {
         // initialise instance variables
-        x = 0;
+        size = 60;
+        xPosition = 310;
+        yPosition = 120;
+        color = "red";
+        isVisible = false;
     }
 
     /**
