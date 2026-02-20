@@ -47,4 +47,13 @@ public class Square
         erase();
         isVisible = false;
     }
+    
+    /**
+     * Moves the Square a few pixels to the right.
+     */
+    public void moveRight()
+    {
+        moveHorizontal(20);
+    }
+    
 }
