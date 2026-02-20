@@ -186,4 +186,15 @@ public class Square
         draw();
     }
     
+    /**
+     * Helper method, to validate color strings.
+     * 
+     * @param color The color string to validate.
+     * @return  The validation result (true, false).
+     */
+    private boolean isValidColor(String color)
+    {
+        return color.equals("red") || color.equals("yellow") || color.equals("blue") 
+            || color.equals("green") || color.equals("magenta") || color.equals("black");
+    }
 }
