@@ -153,4 +153,15 @@ public class Square
         }
     }
     
+    /**
+     * Changes size of the square.
+     * 
+     * @param newSize   The number of pixels for the size of the square (must be >= 0).
+     */
+    public void changeSize(int newSize)
+    {
+        erase();
+        size = newSize;
+        draw();
+    }
 }
