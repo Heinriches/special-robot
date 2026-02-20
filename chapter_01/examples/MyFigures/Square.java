@@ -56,4 +56,12 @@ public class Square
         moveHorizontal(20);
     }
     
+    /**
+     * Moves the Square a few pixels to the left.
+     */
+    public void moveLeft()
+    {
+        moveHorizontal(-20);
+    }
+    
 }
