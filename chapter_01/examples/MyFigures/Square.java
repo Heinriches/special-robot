@@ -89,4 +89,16 @@ public class Square
         xPosition += distance;
         draw();
     }
+    
+    /**
+     * Moves the square vertically.
+     * 
+     * @param distance  The number of pixels to move (positive moves down, negative up).
+     */
+    public void moveVertival(int distance)
+    {
+        erase();
+        yPosition += distance;
+        draw();
+    }
 }
