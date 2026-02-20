@@ -194,7 +194,7 @@ public class Square
      */
     private boolean isValidColor(String color)
     {
-        return color.equals("red") || color.equals("yellow") || color.equals("blue") 
-            || color.equals("green") || color.equals("magenta") || color.equals("black");
+        return color.equalsIgnoreCase("red") || color.equalsIgnoreCase("yellow") || color.equalsIgnoreCase("blue") 
+            || color.equalsIgnoreCase("green") || color.equalsIgnoreCase("magenta") || color.equalsIgnoreCase("black");
     }
 }
