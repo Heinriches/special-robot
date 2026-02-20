@@ -73,6 +73,10 @@ public class Square
     }
     
     /**
-     * 
+     * Moves the Square a few pixels down.
      */
+    public void moveDown()
+    {
+        moveVertical(20);
+    }
 }
