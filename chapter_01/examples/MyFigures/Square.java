@@ -154,12 +154,17 @@ public class Square
     }
     
     /**
-     * Changes size of the square.
+     * Changes the size of the square.
      * 
-     * @param newSize   The number of pixels for the size of the square (must be >= 0).
+     * @param newSize   The new size in pixels (must be >= 0).
+     * @throws  IllegalArgumentException    If newSize is negative.
      */
     public void changeSize(int newSize)
     {
+        if(newSize < 0)
+        {
+            throw new IllegalArgumentException("Size cannot be negative: " + newSize);
+        }
         erase();
         size = newSize;
         draw();
@@ -168,11 +173,17 @@ public class Square
     /**
      * Changes the color of the square.
      * 
-     * @param newColor  The new color for the square ("red", "yellow", "blue", "green", "magenta", or "black"). 
+     * @param newColor  The new color for the square ("red", "yellow", "blue", "green", "magenta", or "black").
+     * @throws IllegalArgumentException     If newColor is not supported.
      */
     public void changeColor(String newColor)
     {
+        if(!isValidColor(newColor)
+        {
+            throw new IllegalArgumentException("Unsupported color: " + newColor);
+        }
         color = newColor;
         draw();
     }
+    
 }
