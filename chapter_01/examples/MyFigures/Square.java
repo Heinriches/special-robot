@@ -81,7 +81,7 @@ public class Square
     /**
      * Moves the square horizontally.
      * 
-     * @param distance  The number of pixels to move (positive moves to the right, negative to the left).
+     * @param distance  The number of pixels to move (positive to the right, negative to the left).
      */
     public void moveHorizontal(int distance)
     {
@@ -93,7 +93,7 @@ public class Square
     /**
      * Moves the square vertically.
      * 
-     * @param distance  The number of pixels to move (positive moves down, negative up).
+     * @param distance  The number of pixels to move (positive down, negative up).
      */
     public void moveVertical(int distance)
     {
@@ -101,4 +101,30 @@ public class Square
         yPosition += distance;
         draw();
     }
+    
+    /**
+     * Slowly moves the square horizontally.
+     * 
+     * @param distance  The number of pixels to move (positive to the right, negative to the left).
+     */
+    public void slowMoveHorizontal(int distance)
+    {
+        int delta;
+        
+        if(distance < 0)
+        {
+            delta = -1;
+            distance = -distance;
+        }
+        else{
+            delta = 1;
+        }
+        
+        for(int i = 0; i < distance; i++)
+        {
+            xPosition += delta;
+            draw();
+        }
+    }
+    
 }
