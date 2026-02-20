@@ -178,11 +178,11 @@ public class Square
      */
     public void changeColor(String newColor)
     {
-        if(!isValidColor(newColor)
+        if(!isValidColor(newColor))
         {
             throw new IllegalArgumentException("Unsupported color: " + newColor);
         }
-        color = newColor;
+        color = newColor.toLowerCase();
         draw();
     }
     
@@ -190,7 +190,7 @@ public class Square
      * Helper method, to validate color strings.
      * 
      * @param color The color string to validate.
-     * @return  The validation result (true, false).
+     * @return  True if valid, false otherwise.
      */
     private boolean isValidColor(String color)
     {
