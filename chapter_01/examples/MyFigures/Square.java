@@ -186,7 +186,18 @@ public class Square
         draw();
     }
     
-    
+    /**
+     * Draw the square with current specifications on screen.
+     */
+    public void draw()
+    {
+        if(isVisible)
+        {
+            Canvas canvas = Canvas.getCanvas();
+            canvas.draw(this, color, new Rectangle(xPosition, yPosition, size, size));
+            canvas.wait(10);
+        }
+    }
     
     /**
      * Helper method, to validate color strings.
