@@ -1,33 +1,13 @@
+import java.awt.*;
 
 /**
- * Write a description of class Triangle here.
- *
- * @author (your name)
- * @version (a version number or a date)
+ * A triangle that can be manipulated and that draws itself on a canvas.
+ * 
+ * @author Michael Kolling and David J. Barnes
+ * @version 7.0
  */
+
 public class Triangle
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
-     * Constructor for objects of class Triangle
-     */
-    public Triangle()
-    {
-        // initialise instance variables
-        x = 0;
-    }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
-    }
+    
 }
