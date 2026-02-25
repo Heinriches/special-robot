@@ -186,6 +186,8 @@ public class Square
         draw();
     }
     
+    
+    
     /**
      * Helper method, to validate color strings.
      * 
