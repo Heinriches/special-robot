@@ -206,7 +206,7 @@ public class Square
     {
         if(isVisible)
         {
-            Canvas canvas - Canvas.getCanvas();
+            Canvas canvas = Canvas.getCanvas();
             canvas.erase(this);
         }
     }
