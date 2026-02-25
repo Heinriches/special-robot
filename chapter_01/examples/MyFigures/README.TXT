@@ -40,3 +40,13 @@ It illustrates a number of concepts:
     -   objects hold data (attributes, or fields).
     -   the operations and fields are common to all objects.
     -   the values stored in the fields can be different for each object.
+    
+The project also demonstrates
+
+    -   BlueJ object creation.
+    -   interactive method invocation.
+    -   parameter passing.
+    
+A good second project to look at after this is "picture", which adds a class
+to those ones in this project. That class (named "Picture") uses the shapes
+to draw a picture. It can be used to experiment with coding.
