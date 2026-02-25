@@ -187,7 +187,7 @@ public class Square
     }
     
     /**
-     * Draw the square with current specifications on screen.
+     * Draws the square with current specifications on screen.
      */
     public void draw()
     {
@@ -198,6 +198,19 @@ public class Square
             canvas.wait(10);
         }
     }
+    
+    /**
+     * Erases the square on the screen.
+     */
+    public void erase()
+    {
+        if(isVisible)
+        {
+            Canvas canvas - Canvas.getCanvas();
+            canvas.erase(this);
+        }
+    }
+    
     
     /**
      * Helper method, to validate color strings.
